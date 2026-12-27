@@ -122,6 +122,8 @@ Cambiano le macchine, cambiano i sistemi operativi, cambia il modo di lavorare, 
 
 Lavoro con Linux e con i prodotti Red Hat dal 1995. Nel tempo mi sono occupato soprattutto di sistemi, infrastrutture e automazione.
 
+Il mio percorso professionale è raccontato anche sul mio [profilo LinkedIn](https://www.linkedin.com/in/gianlucacherubini/).
+
 Anche il mio nome su GitHub, **nightshifter75**, racconta una parte di questa storia: nasce da un progetto per Enel Energia nel quale lavorai soltanto di notte.
 
 # Quarant'anni dopo: il MEGA65
@@ -148,10 +150,6 @@ Le prime impressioni sono state ottime. La macchina è elegante e solida, la tas
 Ho provato al volo il clone di *The Great Giana Sisters*: fluido, responsivo, senza problemi e senza tasto “torna al menu principale”. Non serve nemmeno spegnere e riaccendere: si usa il tasto **RESET**, come una volta.
 
 Non è soltanto nostalgia. È il piacere di tornare a programmare in BASIC, fare qualche piccolo gioco e ritrovare un rapporto diretto con la macchina, senza strati inutili tra me e ciò che sto facendo. Il manuale cartaceo è tornato nella scatola: terrò aperto l'iPad con il PDF.
-
-In questo repository raccoglierò gradualmente la storia dell'informatico e i suoi appunti sul MEGA65. I capitoli arriveranno un po' alla volta: prima le fondamenta, poi il resto.
-
-**…e non finisce qui!**
 
 # Perché questi appunti?
 
