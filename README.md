@@ -155,4 +155,4 @@ Qui voglio scrivere le cose bene, giuste e corrette, in modo che possano essere 
 
 Digitale per scelta, musicista nell'anima, caffeina per necessità. ☕
 
-![L'informatico](img/infografica/l-informatico.jpg)
+![L'informatico](img/l-informatico.jpg)
