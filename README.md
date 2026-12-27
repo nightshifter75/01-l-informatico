@@ -62,14 +62,12 @@ Il computer era stato comperato per giocare, “così almeno state bbòni e nun 
 
 Nessuno vedeva il potenziale in quella attività così noiosa, dove si passavano ore e ore a fare cose strambe per poi, dopo tanto tempo e fatica, ottenere una cosa stupida.
 
-> “Ahò! Ma che stai a ffà? Ma gioca, no? Che sò quelle fregnacce colorate?”
-
-Ma scusa, perché non giochi e guardi il televisore fare quelle strisce di colore strano?
-
+> “Ahò! Ma che stai a ffà? Ma gioca, no? Che sò quelle fregnacce colorate?” (traduzione: ”Ma scusa, perché non giochi e guardi il televisore fare quelle strisce di colore strano?”)
+>
 > “Ma non tutti i giochi sono su cartuccia, questo è su nastro e si deve caricare.”
-
+>
 > “Ma che stai a ffà? È da stamatìna che scrivi quee cose strane, te fai male all'occhi! E poi a che servono?”
-
+>
 > “Sto facendo un programma che ti chiede di indovinare un numero! E quando lo hai indovinato ti dice quanti tentativi hai fatto!”
 
 E altre mille conversazioni sciocche fra me, i miei familiari e i miei amici.
