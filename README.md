@@ -104,17 +104,17 @@ E il sabato successivo niente schedina del Totocalcio… Tornai alle mie strambe
 
 # Dall'Amiga ai Mac
 
-Dopo il Commodore 64 arrivarono l'Amiga 500 e i PC compatibili con processore 486DX. Poi acquistai il mio primo iMac DV e da allora i Mac sono diventati i miei computer principali.
+Quando ho iniziato con i computer non me li comperavo da solo: a dieci anni mia madre mi regalò il Commodore 64 e nel 1991 lo rivendemmo, con una valanga di giochi e accessori, al compagno di squadra di mio fratello per comperare un Amiga 500.
 
-Quando ho iniziato con i computer non me li comperavo da solo: a 10 anni mia madre mi regalò il Commodore 64 e nel 1991 rivendemmo il Commodore 64 con una valanga di giochi e accessori al compagno di squadra di mio fratello per comperare un Amiga 500. Dopo, nel ’93, con i primi lavori mentre ero studente, racimolai i soldi per acquistare un 386 SX assemblato. Passai poi, sempre grazie ai lavoretti non solo estivi a un 486 DX4 e poi quando andai a vivere da solo nel 2000 passai a un iMac G3 Graphite. Da lì poi sono arrivati diversi PC aziendali, e ho comperato un iBook G4 qualche anno dopo.
+Dopo, nel 1993, con i primi lavori mentre ero studente, racimolai i soldi per acquistare un 386 SX assemblato. Passai poi, sempre grazie ai lavoretti non solo estivi, a un 486 DX4. Quando andai a vivere da solo, nel 2000, passai a un iMac G3 Graphite. Da lì sono arrivati diversi PC aziendali e, qualche anno dopo, ho comperato un iBook G4.
 
-Da quel momento fino a oggi ho sempre rivenduto il mio iMac e il mio iBook per comperare il modello successivo e mano mano sono diventati un Mac Studio e un MacBook Neo. E nel frattempo sono arrivati diversi PC portatili e assemblati, per lavoro, per realizzare “home lab” e altre cose.
+Da quel momento fino a oggi ho sempre rivenduto il mio iMac e il mio iBook per comperare il modello successivo, finché mano a mano sono diventati un Mac Studio e un MacBook Neo. Nel frattempo sono arrivati diversi PC portatili e assemblati, per lavoro, per realizzare home lab e altre cose.
 
-I sistemi operativi li ho usati e studiati tutti: dal DOS 5.0 e Windows 3.1, passando per Windows NT fino a Windows 11 e Windows Server, tutte le distro Linux possibili e immaginabili (ma principalmente Red Hat), da Sun Solaris 8 in sù, da IBM AIX 4 in sù e naturalmente da Mac OS 9 a macOS 27.
+I sistemi operativi li ho usati e studiati tutti: dal DOS 5.0 e Windows 3.1, passando per Windows NT fino a Windows 11 e Windows Server; tutte le distribuzioni Linux possibili e immaginabili, ma principalmente Red Hat; da Sun Solaris 8 in su, da IBM AIX 4 in su e naturalmente da Mac OS 9 a macOS 27.
 
-All’inizio della mia carriera facevo lo sviluppatore COBOL su un vero IBM 3270, poi quasi subito ho fatto infrastruttura e ora sono DevOps (qualsiasi cosa voglia dire). Ho più di trent'anni di esperienza alle spalle e credo di poter dire senza ombra di smentita che una buona fetta dell’informatica l’ho vissuta sulla mia pelle.
+All'inizio della mia carriera facevo lo sviluppatore COBOL su un vero IBM 3270, poi quasi subito sono passato all'infrastruttura e ora sono DevOps, qualsiasi cosa voglia dire. Ho più di trent'anni di esperienza alle spalle e credo di poter dire, senza tema di smentita, che una buona fetta dell'informatica l'ho vissuta sulla mia pelle.
 
-Ma niente ha il fascino del primo programma BASIC che ho scritto. Il computer che mi è rimasto nel cuore è il Commodore 64. Se è vero che non sono un fanatico del retrocomputing (anzi tutto il contrario), è altrettanto vero che l’esperienza mi ha fatto capire che le persone che si affacciano a questa materia, per lavoro o per hobby, dovrebbero secondo me fare qualche passo indietro.
+Ma niente ha il fascino del primo programma BASIC che ho scritto. Il computer che mi è rimasto nel cuore è il Commodore 64. Se è vero che non sono un fanatico del retrocomputing, anzi tutto il contrario, è altrettanto vero che l'esperienza mi ha fatto capire che le persone che si affacciano a questa materia, per lavoro o per hobby, dovrebbero secondo me fare qualche passo indietro.
 
 Cambiano le macchine, cambiano i sistemi operativi, cambia il modo di lavorare, ma la curiosità è rimasta la stessa di quel bambino davanti al Commodore 64: capire come funzionano le cose, provarle, romperle e, possibilmente, rimetterle insieme meglio di prima.
 
