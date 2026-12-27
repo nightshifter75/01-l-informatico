@@ -106,6 +106,16 @@ E il sabato successivo niente schedina del Totocalcio… Tornai alle mie strambe
 
 Dopo il Commodore 64 arrivarono l'Amiga 500 e i PC compatibili con processore 486DX. Poi acquistai il mio primo iMac DV e da allora i Mac sono diventati i miei computer principali.
 
+Quando ho iniziato con i computer non me li comperavo da solo: a 10 anni mia madre mi regalò il Commodore 64 e nel 1991 rivendemmo il Commodore 64 con una valanga di giochi e accessori al compagno di squadra di mio fratello per comperare un Amiga 500. Dopo, nel ’93, con i primi lavori mentre ero studente, racimolai i soldi per acquistare un 386 SX assemblato. Passai poi, sempre grazie ai lavoretti non solo estivi a un 486 DX4 e poi quando andai a vivere da solo nel 2000 passai a un iMac G3 Graphite. Da lì poi sono arrivati diversi PC aziendali, e ho comperato un iBook G4 qualche anno dopo.
+
+Da quel momento fino a oggi ho sempre rivenduto il mio iMac e il mio iBook per comperare il modello successivo e mano mano sono diventati un Mac Studio e un MacBook Neo. E nel frattempo sono arrivati diversi PC portatili e assemblati, per lavoro, per realizzare “home lab” e altre cose.
+
+I sistemi operativi li ho usati e studiati tutti: dal DOS 5.0 e Windows 3.1, passando per Windows NT fino a Windows 11 e Windows Server, tutte le distro Linux possibili e immaginabili (ma principalmente Red Hat), da Sun Solaris 8 in sù, da IBM AIX 4 in sù e naturalmente da Mac OS 9 a macOS 27.
+
+All’inizio della mia carriera facevo lo sviluppatore COBOL su un vero IBM 3270, poi quasi subito ho fatto infrastruttura e ora sono DevOps (qualsiasi cosa voglia dire). Ho più di trent'anni di esperienza alle spalle e credo di poter dire senza ombra di smentita che una buona fetta dell’informatica l’ho vissuta sulla mia pelle.
+
+Ma niente ha il fascino del primo programma BASIC che ho scritto. Il computer che mi è rimasto nel cuore è il Commodore 64. Se è vero che non sono un fanatico del retrocomputing (anzi tutto il contrario), è altrettanto vero che l’esperienza mi ha fatto capire che le persone che si affacciano a questa materia, per lavoro o per hobby, dovrebbero secondo me fare qualche passo indietro.
+
 Cambiano le macchine, cambiano i sistemi operativi, cambia il modo di lavorare, ma la curiosità è rimasta la stessa di quel bambino davanti al Commodore 64: capire come funzionano le cose, provarle, romperle e, possibilmente, rimetterle insieme meglio di prima.
 
 # Linux, Red Hat e turni di notte
@@ -114,11 +124,9 @@ Lavoro con Linux e con i prodotti Red Hat dal 1995. Nel tempo mi sono occupato s
 
 Anche il mio nome su GitHub, **nightshifter75**, racconta una parte di questa storia: nasce da un progetto per Enel Energia nel quale lavorai soltanto di notte.
 
-Oggi il percorso continua con Oracle Linux e Oracle Linux Automation Manager. Il laboratorio domestico e il relativo POC si trovano nel repository [06-olam-poc](https://github.com/nightshifter75/06-olam-poc), che resta volutamente tecnico e professionale.
-
 # Quarant'anni dopo: il MEGA65
 
-Quarant'anni dopo quel Natale è arrivato prima il Commodore 64x PC, una macchina di cui sono entusiasta. Ho il modello base, quello che costa meno, praticamente una tastiera meccanica e basta: più che sufficiente per godere appieno di Fedora Linux e di VICE come emulatore.
+Quarant'anni dopo quel Natale è arrivato prima il Commodore 64x PC, una macchina di cui sono entusiasta. Ho il modello base, quello che costa meno, praticamente una tastiera meccanica e basta: più che sufficiente per godere appieno di Fedora Linux e di VICE come emulatore. Qui la pagina di WordPress da trasformare qui in GitHub: https://nightshifter75.wordpress.com/2025/11/04/commodore-64x-pc/
 
 Non sono stato il solo a “festeggiare”: tantissime persone, in nome di una rinnovata ventata di retro-tecnologia che non porta con sé la tossicità dei social network, hanno fondato movimenti e associazioni. Qualcuno ha addirittura rifondato la Commodore con spirito pionieristico, acquistando i brevetti e promettendo una “parte due”: una linea temporale immaginaria, tipo *Ritorno al futuro*, nella quale il Commodore 64 è ancora il computer più venduto di tutti i tempi e la tecnologia unisce le persone nella collaborazione e nella pace.
 
