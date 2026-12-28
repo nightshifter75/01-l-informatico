@@ -143,7 +143,7 @@ Poi però mi sono imbattuto nel sito [mega65.org](https://mega65.org/) e sono ri
 
 Ho scaricato la documentazione e un emulatore, ho cominciato a esplorarlo… e me ne sono innamorato.
 
-L'ho ordinato lunedì 9 febbraio 2026 e giovedì 12 febbraio, alle 13:00 in punto, UPS me lo ha consegnato. Insieme al MEGA65 ho acquistato un joystick [ArcadeR](https://amigastore.eu/919-arcader-joystick.html) e una coppia di [Paddles](https://en.wikipedia.org/wiki/Paddle_(game_controller)) Atari: quarant'anni dopo, di nuovo le paddles.
+L'ho ordinato lunedì 9 febbraio 2026 e giovedì 12 febbraio, alle 13:00 in punto, UPS me lo ha consegnato. Insieme al MEGA65 ho acquistato un joystick [ArcadeR](https://amigastore.eu/919-arcader-joystick.html) e una coppia di [Paddles](https://en.wikipedia.org/wiki/Paddle_(game_controller)) Atari: quarant'anni dopo, di nuovo le paddles, che servono a giocare a [LeMans](https://it.wikipedia.org/wiki/LeMans_(videogioco_1982)) su cartuccia (trovata su eBay a 20€).
 
 Le prime impressioni sono state ottime. La macchina è elegante e solida, la tastiera è perfetta e fa il suo lavoro meglio della mia tastiera da gaming. Quando carica le immagini disco delle demo fa perfino il rumore del drive che faceva l'Amiga 500. La resa sul monitor è eccelsa, sia video sia audio, e per fortuna si può togliere l'effetto CRT, che odio.
 
