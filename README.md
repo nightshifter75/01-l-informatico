@@ -4,7 +4,7 @@
 
 Questa storia inizia esattamente il 25 dicembre 1985. Roma, quartiere Magliana. Avevo dieci anni e mia madre mi regalò un [Commodore 64](https://it.wikipedia.org/wiki/Commodore_64) tutto accessoriato.
 
-I miei due fratelli un po' prepotenti in poco tempo monopolizzarono il computer giocando a [International Soccer](https://it.wikipedia.org/wiki/International_Soccer_(videogioco_1983)) e [Lazarian](https://it.wikipedia.org/wiki/Lazarian). Quando arrivava il mio turno, anch'io mi divertivo a giocare a [Le Mans](https://it.wikipedia.org/wiki/LeMans_(videogioco_1982)), con le [paddles](https://it.wikipedia.org/wiki/Paddle_(periferica)) derivate dal [Commodore VIC-20](https://it.wikipedia.org/wiki/Commodore_VIC-20)…
+I miei due fratelli un po' prepotenti in poco tempo monopolizzarono il computer giocando a [International Soccer](https://it.wikipedia.org/wiki/International_Soccer_(videogioco_1983)) e [Lazarian](https://it.wikipedia.org/wiki/Lazarian). Quando arrivava il mio turno, anch'io mi divertivo a giocare a [Le Mans](https://it.wikipedia.org/wiki/LeMans_(videogioco_1982)), con le [Paddles](https://it.wikipedia.org/wiki/Paddle) derivate dal [Commodore VIC-20](https://it.wikipedia.org/wiki/Commodore_VIC-20)…
 
 …ma la mia vera passione era nelle pagine del manuale di istruzioni: come programmare con il linguaggio BASIC. Non avevo ancora trovato grandi stimoli come i miei coetanei: qualcuno voleva fare il calciatore, qualcuna la ballerina, altri il pilota di Formula 1 o la rock-star. Io non avevo ancora trovato una strada che mi piacesse. Ma da lì a poche settimane pensai: **“Da grande farò il programmatore!”**
 
