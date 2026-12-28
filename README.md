@@ -149,7 +149,7 @@ Le prime impressioni sono state ottime. La macchina è elegante e solida, la tas
 
 Ho provato al volo il clone di *The Great Giana Sisters*: fluido, responsivo, senza problemi e senza tasto “torna al menu principale”. Non serve nemmeno spegnere e riaccendere: si usa il tasto **RESET**, come una volta.
 
-Non è soltanto nostalgia. È il piacere di tornare a programmare in BASIC, fare qualche piccolo gioco e ritrovare un rapporto diretto con la macchina, senza strati inutili tra me e ciò che sto facendo. Il manuale cartaceo è tornato nella scatola: terrò aperto l'iPad con il PDF.
+Non è soltanto nostalgia. È il piacere di tornare a programmare in BASIC, fare qualche piccolo gioco e ritrovare un rapporto diretto con la macchina, senza strati inutili tra me e ciò che sto facendo. Il manuale cartaceo è tornato nella scatola: terrò aperto l'iPad con il PDF (anche perché viene aggiornato [spesso](https://files.mega65.org/html/main.php)).
 
 # Perché questi appunti?
 
