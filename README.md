@@ -128,7 +128,7 @@ Anche il mio nome su GitHub, **nightshifter75**, racconta una parte di questa st
 
 # Quarant'anni dopo: il MEGA65
 
-Quarant'anni dopo quel Natale è arrivato prima il Commodore 64x PC, una macchina di cui sono entusiasta. Ho il modello base, quello che costa meno, praticamente una tastiera meccanica e basta: più che sufficiente per godere appieno di Fedora Linux e di VICE come emulatore. Qui la pagina di WordPress da trasformare qui in GitHub: https://nightshifter75.wordpress.com/2025/11/04/commodore-64x-pc/
+Quarant'anni dopo quel Natale è arrivato prima il [Commodore 64x PC](commodore-64x-pc.md), una macchina di cui sono entusiasta.  Ho il modello base, quello che costa meno, praticamente una tastiera meccanica e basta: più che sufficiente per godere appieno di Fedora Linux e di VICE come emulatore.
 
 Non sono stato il solo a “festeggiare”: tantissime persone, in nome di una rinnovata ventata di retro-tecnologia che non porta con sé la tossicità dei social network, hanno fondato movimenti e associazioni. Qualcuno ha addirittura rifondato la Commodore con spirito pionieristico, acquistando i brevetti e promettendo una “parte due”: una linea temporale immaginaria, tipo *Ritorno al futuro*, nella quale il Commodore 64 è ancora il computer più venduto di tutti i tempi e la tecnologia unisce le persone nella collaborazione e nella pace.
 
@@ -143,7 +143,9 @@ Poi però mi sono imbattuto nel sito [mega65.org](https://mega65.org/) e sono ri
 
 Ho scaricato la documentazione e un emulatore, ho cominciato a esplorarlo… e me ne sono innamorato.
 
-L'ho ordinato lunedì 9 febbraio 2026 e giovedì 12 febbraio, alle 13:00 in punto, UPS me lo ha consegnato. Insieme al MEGA65 ho acquistato un joystick [ArcadeR](https://amigastore.eu/919-arcader-joystick.html) e una coppia di [Paddles](https://en.wikipedia.org/wiki/Paddle_(game_controller)) Atari: quarant'anni dopo, di nuovo le paddles, che servono a giocare a [LeMans](https://it.wikipedia.org/wiki/LeMans_(videogioco_1982)) su cartuccia (trovata su eBay a 20€).
+L'ho ordinato lunedì 9 febbraio 2026 e giovedì 12 febbraio, alle 13:00 in punto, UPS me lo ha consegnato: [qui trovi l'unboxing completo](mega65.md).
+
+Insieme al MEGA65 ho acquistato un joystick [ArcadeR](https://amigastore.eu/919-arcader-joystick.html) e una coppia di [Paddles](https://en.wikipedia.org/wiki/Paddle_(game_controller)) Atari: quarant'anni dopo, di nuovo le paddles, che servono a giocare a [LeMans](https://it.wikipedia.org/wiki/LeMans_(videogioco_1982)) su cartuccia (trovata su eBay a 20€).
 
 Le prime impressioni sono state ottime. La macchina è elegante e solida, la tastiera è perfetta e fa il suo lavoro meglio della mia tastiera da gaming. Quando carica le immagini disco delle demo fa perfino il rumore del drive che faceva l'Amiga 500. La resa sul monitor è eccelsa, sia video sia audio, e per fortuna si può togliere l'effetto CRT, che odio.
 
@@ -159,4 +161,4 @@ Qui voglio scrivere le cose bene, giuste e corrette, in modo che possano essere 
 
 Digitale per scelta, musicista nell'anima, caffeina per necessità. ☕
 
-![L'informatico](img/l-informatico.jpg)
+![L'informatico](img/infografica/l-informatico.jpg)
