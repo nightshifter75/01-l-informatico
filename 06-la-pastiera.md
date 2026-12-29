@@ -49,7 +49,7 @@ Cominciamo con la prima fila di tasti **GRIGI**, a partire dal secondo tasto in 
 Di seguito a destra ci sono due gruppetti di quattro pulsanti da F1 (F2 con SHIFT premuto come mostra il fronte del tasto), F3 (F$ stesso discorso), ecc… fino a F14 e poi c’è un tasto HELP che però si può considerare come F15 (F16 con SHIFT premuto). Questi tasti F1-HELP sono personalizzabili dagli sviluppatori nei programmi, ma hanno anche delle funzioni generali:
 
 | F1 | Passa dalla visualizzazione a 40 colonne per 25 righe a quella 80 colonne per 25 righe e viceversa |
-|:--|:--|:--|
+| --- | --- | --- |
 | F2 | Nessuna funzione |
 | F3 | Equivalente al comando DIR |
 | F4 | Equivalente al comando DIR "*=PRG" |
@@ -65,6 +65,25 @@ Di seguito a destra ci sono due gruppetti di quattro pulsanti da F1 (F2 con SHIF
 | F14 | Equivalente al tasto SHIFT+INST DEL |
 | HELP/F15 | Equivalente al comando HELP |
 | HELP/F16 | Equivalente al comando HELP |
+
+|Tasto|Funzione|
+|:--|:--|
+|F1|Passa dalla visualizzazione a 40 colonne per 25 righe a quella 80 colonne per 25 righe e viceversa|
+|F2|Nessuna funzione|
+|F3|Equivalente al comando DIR|
+|F4|Equivalente al comando DIR "*=PRG"|
+|F5|Muove il cursore una parola indietro|
+|F6|Visualizza KEY6 sullo schermo|
+|F7|Muove il cursore una parola avanti|
+|F8|Entra nel machine language monitor. Digitare X e RETURN per uscire.|
+|F9|Scorre un listato BASIC una linea in basso|
+|F10|Visualizza KEY10 sullo schermo|
+|F11|Scorre un listato BASIC una linea in alto|
+|F12|Visualizza KEY 12 sullo schermo|
+|F13|Equivalente al tasto INST DEL|
+|F14|Equivalente al tasto SHIFT+INST DEL|
+|HELP/F15|Equivalente al comando HELP|
+|HELP/F16|Equivalente al comando HELP|
 
 **TAB**: esegue una tabulazione in avanti. Inutile premere SHIFT o CTRL o ALT insieme a TAB per ottenere una tabulazione indietro. Ci sono altri modi che si vedranno in questa pagina.
 
