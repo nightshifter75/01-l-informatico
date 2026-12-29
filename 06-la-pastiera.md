@@ -93,7 +93,7 @@ Adesso proseguiamo con tutti i tasti **BIANCHI**.
 
 **SHIFT** (tutti e due i tasti): è un tasto modificatore. Fa parte delle combinazioni di tasti.
 
-**BARRA SPAZIO**:** **niente altro che la barra spazio. 
+**BARRA SPAZIO**: niente altro che la barra spazio. 
 
 **TASTI CARATTERE**: (prima fila dalla ← alla £, seconda fila dalla Q alla ↑, terza fila dalla A all’=, quarta fila dalla Z alla 7): questi tasti hanno dei simboli in nero stampigliati sulla sommità del tasto e dei simboli in grigio stampigliati sul fronte del tasto. Ed esempio il tasto A ha stampigliato in nero A sulla sommità del tasto e ⎾ ♠︎ stampigliati in grigio sul fronte del tasto. 
 
