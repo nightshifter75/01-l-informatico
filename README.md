@@ -2,7 +2,7 @@
 
 # Natale 1985
 
-Questa storia inizia esattamente il 25 dicembre 1985. Roma, quartiere Magliana. Avevo dieci anni e mia madre mi regalò un [Commodore 64](https://it.wikipedia.org/wiki/Commodore_64) tutto accessoriato.
+Questa storia inizia esattamente il 25 dicembre 1985. Roma, quartiere Magliana. Avevo dieci anni e mia madre mi regalò un **Commodore 64** tutto accessoriato.
 
 I miei due fratelli un po' prepotenti in poco tempo monopolizzarono il computer giocando a **International Soccer** e **Lazarian**. Quando arrivava il mio turno, anch'io mi divertivo a giocare a **Le Mans**, con le **Paddles** derivate dal **Commodore VIC-20**…
 
