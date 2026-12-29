@@ -49,7 +49,7 @@ Cominciamo con la prima fila di tasti **GRIGI**, a partire dal secondo tasto in 
 Di seguito a destra ci sono due gruppetti di quattro pulsanti da F1 (F2 con SHIFT premuto come mostra il fronte del tasto), F3 (F$ stesso discorso), ecc… fino a F14 e poi c’è un tasto HELP che però si può considerare come F15 (F16 con SHIFT premuto). Questi tasti F1-HELP sono personalizzabili dagli sviluppatori nei programmi, ma hanno anche delle funzioni generali:
 
 | F1 | Passa dalla visualizzazione a 40 colonne per 25 righe a quella 80 colonne per 25 righe e viceversa |
-| --- | --- | --- |
+|:--|:--|:--|
 | F2 | Nessuna funzione |
 | F3 | Equivalente al comando DIR |
 | F4 | Equivalente al comando DIR "*=PRG" |
@@ -149,14 +149,9 @@ ESC,4 -----------> passa a 40 colonne e 25 righe e ripulisce lo schermoESC,8 ---
  
 
 **SUONI**
-
- 
- 
- 
-
-CTRL+G ---> suona una campanellaESC,G ----> abilita la campanellaESC,H ----> disabilita la campanella
- 
- 
+* CTRL+G ---> suona una campanella
+* ESC,G ----> abilita la campanella
+* ESC,H ----> disabilita la campanella
 
 **COLORI**
 
