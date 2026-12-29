@@ -48,24 +48,6 @@ Cominciamo con la prima fila di tasti **GRIGI**, a partire dal secondo tasto in 
 
 Di seguito a destra ci sono due gruppetti di quattro pulsanti da F1 (F2 con SHIFT premuto come mostra il fronte del tasto), F3 (F$ stesso discorso), ecc… fino a F14 e poi c’è un tasto HELP che però si può considerare come F15 (F16 con SHIFT premuto). Questi tasti F1-HELP sono personalizzabili dagli sviluppatori nei programmi, ma hanno anche delle funzioni generali:
 
-| F1 | Passa dalla visualizzazione a 40 colonne per 25 righe a quella 80 colonne per 25 righe e viceversa |
-| --- | --- | --- |
-| F2 | Nessuna funzione |
-| F3 | Equivalente al comando DIR |
-| F4 | Equivalente al comando DIR "*=PRG" |
-| F5 | Muove il cursore una parola indietro |
-| F6 | Visualizza KEY6 sullo schermo |
-| F7 | Muove il cursore una parola avanti |
-| F8 | Entra nel machine language monitor. Digitare X e RETURN per uscire. |
-| F9 | Scorre un listato BASIC una linea in basso |
-| F10 | Visualizza KEY10 sullo schermo |
-| F11 | Scorre un listato BASIC una linea in alto |
-| F12 | Visualizza KEY 12 sullo schermo |
-| F13 | Equivalente al tasto INST DEL |
-| F14 | Equivalente al tasto SHIFT+INST DEL |
-| HELP/F15 | Equivalente al comando HELP |
-| HELP/F16 | Equivalente al comando HELP |
-
 |Tasto|Funzione|
 |:--|:--|
 |F1|Passa dalla visualizzazione a 40 colonne per 25 righe a quella 80 colonne per 25 righe e viceversa|
@@ -121,19 +103,20 @@ Non ho trovato una infografica decente della tastiera del Mega65, ma ripropongo 
 
 Di seguito i codici [PETSCII](https://style64.org/petscii/) dei caratteri ottenibili in ordine dalla prima fila, con i modificatori **MEGA** e **SHIFT**:
 
-| ← | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 0 | + | – | £ |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 96 | | | | | | | | | 41 | 48 | 166 | 124 | 168 |
-| 95 | 33 | 34 | 35 | 36 | 37 | 38 | 39 | 40 | 41 | 48 | 219 | 221 | 169 |
-| Q | W | E | R | T | Y | U | I | O | P | @ | * | ↑ | |
-| 171 | 179 | 177 | 178 | 163 | 183 | 184 | 162 | 185 | 175 | 164 | 223 | 126 | |
-| 113 | 119 | 197 | 114 | 116 | 121 | 117 | 105 | 111 | 112 | 186 | 192 | 126 | |
-| A | S | D | F | G | H | J | K | L | : | , | = | | |
-| 176 | 174 | 172 | 187 | 165 | 180 | 181 | 161 | 182 | 219 | 221 | 95 | | |
-| 193 | 211 | 196 | 198 | 199 | 200 | 202 | 203 | 204 | 91 | 92 | 61 | | |
-| Z | X | C | V | B | N | M | , | . | / | | | | |
-| 173 | 189 | 188 | 190 | 191 | 170 | 167 | 126 | 124 | 92 | | | | |
-| 218 | 216 | 195 | 214 | 194 | 206 | 205 | 60 | 62 | 63 | | | | |
+|1|2|3|4|5|6|7|8|9|10|11|12|13|14|
+|:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|:--|
+|←|1|2|3|4|5|6|7|8|9|0|+|–|£|
+|96|||||||||41|48|166|124|168|
+|95|33|34|35|36|37|38|39|40|41|48|219|221|169|
+|Q|W|E|R|T|Y|U|I|O|P|@|*|↑||
+|171|179|177|178|163|183|184|162|185|175|164|223|126||
+|113|119|197|114|116|121|117|105|111|112|186|192|126||
+|A|S|D|F|G|H|J|K|L|:|,|=|||
+|176|174|172|187|165|180|181|161|182|219|221|95|||
+|193|211|196|198|199|200|202|203|204|91|92|61|||
+|Z|X|C|V|B|N|M|,|.|/|||||
+|173|189|188|190|191|170|167|126|124|92|||||
+|218|216|195|214|194|206|205|60|62|63|||||
 
 Una volta esplorati tutti i tasti, come visto nella tabella sopra, ci sono delle sequenze escape e dei tasti modificatori che hanno delle funzioni speciali e che non visualizzano nessun carattere grafico. Queste non sono incluse nella tabella sopra, che mostra solo i simboli grafici.
 
@@ -168,9 +151,8 @@ ESC,4 -----------> passa a 40 colonne e 25 righe e ripulisce lo schermoESC,8 ---
  
 
 **SUONI**
-* CTRL+G ---> suona una campanella
-* ESC,G ----> abilita la campanella
-* ESC,H ----> disabilita la campanella
+
+CTRL+G ---> suona una campanellaESC,G ----> abilita la campanellaESC,H ----> disabilita la campanella
 
 **COLORI**
 
