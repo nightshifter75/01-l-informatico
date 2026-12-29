@@ -4,7 +4,7 @@
 
 Questa storia inizia esattamente il 25 dicembre 1985. Roma, quartiere Magliana. Avevo dieci anni e mia madre mi regalò un [Commodore 64](https://it.wikipedia.org/wiki/Commodore_64) tutto accessoriato.
 
-I miei due fratelli un po' prepotenti in poco tempo monopolizzarono il computer giocando a [International Soccer](https://it.wikipedia.org/wiki/International_Soccer_(videogioco_1983)) e [Lazarian](https://it.wikipedia.org/wiki/Lazarian). Quando arrivava il mio turno, anch'io mi divertivo a giocare a [Le Mans](https://it.wikipedia.org/wiki/LeMans_(videogioco_1982)), con le [Paddles](https://it.wikipedia.org/wiki/Paddle) derivate dal [Commodore VIC-20](https://it.wikipedia.org/wiki/Commodore_VIC-20)…
+I miei due fratelli un po' prepotenti in poco tempo monopolizzarono il computer giocando a [International Soccer](https://it.wikipedia.org/wiki/International_Soccer) e [Lazarian](https://it.wikipedia.org/wiki/Lazarian). Quando arrivava il mio turno, anch'io mi divertivo a giocare a [Le Mans](https://it.wikipedia.org/wiki/Le_Mans_(videogioco_1982)), con le [Paddles](https://it.wikipedia.org/wiki/Paddle_(periferica)) derivate dal [Commodore VIC-20](https://it.wikipedia.org/wiki/Commodore_VIC-20)…
 
 …ma la mia vera passione era nelle pagine del manuale di istruzioni: come programmare con il linguaggio BASIC. Non avevo ancora trovato grandi stimoli come i miei coetanei: qualcuno voleva fare il calciatore, qualcuna la ballerina, altri il pilota di Formula 1 o la rock-star. Io non avevo ancora trovato una strada che mi piacesse. Ma da lì a poche settimane pensai: **“Da grande farò il programmatore!”**
 
@@ -128,7 +128,7 @@ Anche il mio nome su GitHub, **nightshifter75**, racconta una parte di questa st
 
 # Quarant'anni dopo: il MEGA65
 
-Quarant'anni dopo quel Natale è arrivato prima il [Commodore 64x PC](commodore-64x-pc.md), una macchina di cui sono entusiasta.  Ho il modello base, quello che costa meno, praticamente una tastiera meccanica e basta: più che sufficiente per godere appieno di Fedora Linux e di VICE come emulatore.
+Quarant'anni dopo quel Natale è arrivato prima il [Commodore 64x PC](01-commodore-64x-pc.md), una macchina di cui sono entusiasta. Ho il modello base, quello che costa meno, praticamente una tastiera meccanica e basta: più che sufficiente per godere appieno di Fedora Linux e di VICE come emulatore.
 
 Non sono stato il solo a “festeggiare”: tantissime persone, in nome di una rinnovata ventata di retro-tecnologia che non porta con sé la tossicità dei social network, hanno fondato movimenti e associazioni. Qualcuno ha addirittura rifondato la Commodore con spirito pionieristico, acquistando i brevetti e promettendo una “parte due”: una linea temporale immaginaria, tipo *Ritorno al futuro*, nella quale il Commodore 64 è ancora il computer più venduto di tutti i tempi e la tecnologia unisce le persone nella collaborazione e nella pace.
 
@@ -143,22 +143,14 @@ Poi però mi sono imbattuto nel sito [mega65.org](https://mega65.org/) e sono ri
 
 Ho scaricato la documentazione e un emulatore, ho cominciato a esplorarlo… e me ne sono innamorato.
 
-L'ho ordinato lunedì 9 febbraio 2026 e giovedì 12 febbraio, alle 13:00 in punto, UPS me lo ha consegnato: [qui trovi l'unboxing completo](mega65.md).
+L'ho ordinato lunedì 9 febbraio 2026 e giovedì 12 febbraio, alle 13:00 in punto, UPS me lo ha consegnato: [qui trovi l'unboxing completo](02-mega65.md).
 
-Insieme al MEGA65 ho acquistato un joystick [ArcadeR](arcader.md) e una coppia di [Paddles](paddles.md) Atari: quarant'anni dopo, di nuovo le paddles, che servono a giocare a [Le Mans](le-mans.md) su cartuccia.
+Insieme al MEGA65 ho acquistato un joystick [ArcadeR](03-arcader.md) e una coppia di [Paddles](04-paddles.md) Atari: quarant'anni dopo, di nuovo le paddles, che servono a giocare a [Le Mans](05-le-mans.md) su cartuccia.
 
 Le prime impressioni sono state ottime. La macchina è elegante e solida, la tastiera è perfetta e fa il suo lavoro meglio della mia tastiera da gaming. Quando carica le immagini disco delle demo fa perfino il rumore del drive che faceva l'Amiga 500. La resa sul monitor è eccelsa, sia video sia audio, e per fortuna si può togliere l'effetto CRT, che odio.
 
 Ho provato al volo il clone di *The Great Giana Sisters*: fluido, responsivo, senza problemi e senza tasto “torna al menu principale”. Non serve nemmeno spegnere e riaccendere: si usa il tasto **RESET**, come una volta.
 
 Non è soltanto nostalgia. È il piacere di tornare a programmare in BASIC, fare qualche piccolo gioco e ritrovare un rapporto diretto con la macchina, senza strati inutili tra me e ciò che sto facendo. Il manuale cartaceo è tornato nella scatola: terrò aperto l'iPad con il PDF (anche perché viene aggiornato [spesso](https://files.mega65.org/html/main.php)).
-
-# Perché questi appunti?
-
-Perché la conoscenza nasce dalla condivisione.
-
-Qui voglio scrivere le cose bene, giuste e corrette, in modo che possano essere utili anche a qualcun altro. Non per dimostrare di sapere tutto, ma per lasciare una traccia ordinata di ciò che ho imparato, provato e capito lungo la strada.
-
-Digitale per scelta, musicista nell'anima, caffeina per necessità. ☕
 
 ![L'informatico](img/infografica/l-informatico.jpg)
