@@ -97,7 +97,7 @@ Adesso proseguiamo con tutti i tasti **BIANCHI**.
 
 **TASTI CARATTERE**: (prima fila dalla ← alla £, seconda fila dalla Q alla ↑, terza fila dalla A all’=, quarta fila dalla Z alla 7): questi tasti hanno dei simboli in nero stampigliati sulla sommità del tasto e dei simboli in grigio stampigliati sul fronte del tasto. Ed esempio il tasto A ha stampigliato in nero A sulla sommità del tasto e ⎾ ♠︎ stampigliati in grigio sul fronte del tasto. 
 
-Non ho trovato una infografica decente della tastiera del Mega65, e quindi me la sono fatta da solo una, che dovrebbe contienere esattamente i simboli grafici della tastiera del Mega65. Questi simboli infatti sono invariati dal Commodore PET fino a quello che era il prototipo del Commodore 65, abbandonati poi con i compute Commodore a 16 bit (ovvero gli Amiga):
+Non ho trovato una infografica decente della tastiera del Mega65, e quindi me la sono fatta fare da Scooby. Contiene esattamente i simboli grafici della tastiera del Mega65. Questi simboli infatti sono invariati dal Commodore PET fino a quello che era il prototipo del Commodore 65, abbandonati poi con i compute Commodore a 16 bit (ovvero gli Amiga):
 
 ![](img/la-pastiera/04.png)
 
