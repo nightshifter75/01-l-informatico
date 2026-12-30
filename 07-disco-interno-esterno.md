@@ -1,7 +1,5 @@
 # Il disputar de’ ‘l disco interno et esterno
 
-![](img/disco-interno-esterno/01.jpg)
-
 Come di usano i dischi floppy sul Mega65? 
 
 Per onor di cronaca, il Mega65 usa le immagini disco (file con estensione .D81 per quelle a doppia densità –max 800kb– e .D65 per quelle ad alta densità –1600kb e più–) che possono essere caricate dalla scheda SD interna (d’ora in poi SD in maiuscolo) o sulla micro SD esterna (d’ora in poi sd, in minuscolo), usa i dischi floppy da 3,5 usando il drive interno (immagine a sinistra) e ha la sua porta IEC seriale (immagine a destra, la porta “tonda”) per drive esterni (quelli da 5,25 e 3,5 pollici) e la stampante ad aghi.
